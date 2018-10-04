@@ -1,6 +1,6 @@
 ### Phase 2:Conceptual Design
 
-List of identified function
+#### List of identified function
 
 1.Remove the wastes floating on the water.
 
@@ -9,7 +9,29 @@ List of identified function
 3.Dispose the wastes that are collected.
 
 4.
+|Function 1|
+|---------------|
+|1.               |
+|2.                 |
+|3.            |
+|4.            |
 
+|Function 2|
+|---------------|
+|1.              |
+|2.             |
+|3.          |  
+|4.         |
+ 
+
+|Function 3|
+|---------------|
+|1.         |
+|2.   |
+|3.     |
+|4.     |
+
+# # 
  
 ### Use case diagrams
 
@@ -32,3 +54,19 @@ List of identified function
 ### 2.3 Write the glass box representation of the system in terms of functional blocks
 
 #### (represent material, energy and data interactions with different colours)
+
+
+
+### Task 2.4: Complete the morphological chart by exploring the other alternative means of
+ ### achieving the functions. (You are allowed to use internet to explore means)
+
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|-------|-----|-------|
+|1.Movement|     |        |       |     |
+|2.Connectivity|         |      |    |     |
+|3.Collect|      |          |       |      |
+|4.Dumping|           |         |         |           |
+
+
+
