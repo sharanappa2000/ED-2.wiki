@@ -13,3 +13,15 @@ List of identified function
  
 ### Use case diagrams
 
+
+
+
+
+
+### 2.2 List the inputs, outputs of the system and represent black box model 
+
+|Input|Output|
+|-----|-------|
+
+
+
