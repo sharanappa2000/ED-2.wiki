@@ -22,6 +22,8 @@ List of identified function
 
 |Input|Output|
 |-----|-------|
-
+|1 Energy/Battery|Mechanical/Electrical Energy|
+|2 Materials|Motor,Sensor,|
+|3 Data|Movement|
 
 
